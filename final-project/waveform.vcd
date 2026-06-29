@@ -1,0 +1,315 @@
+$date
+	Mon Jun 29 10:47:38 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module mini_cpu_tb $end
+$var wire 1 ! zero_flag $end
+$var wire 1 " carry_flag $end
+$var wire 8 # acc_out [7:0] $end
+$var reg 1 $ clk $end
+$var reg 8 % data_in [7:0] $end
+$var reg 2 & opcode [1:0] $end
+$var reg 1 ' reset $end
+$scope module dut $end
+$var wire 1 $ clk $end
+$var wire 8 ( data_in [7:0] $end
+$var wire 2 ) opcode [1:0] $end
+$var wire 1 ' reset $end
+$var wire 1 ! zero_flag $end
+$var wire 8 * regB_out [7:0] $end
+$var wire 8 + regA_out [7:0] $end
+$var wire 1 , load_b $end
+$var wire 1 - load_acc $end
+$var wire 1 . load_a $end
+$var wire 1 " carry_flag $end
+$var wire 8 / alu_result [7:0] $end
+$var wire 1 0 alu_cout $end
+$var wire 8 1 acc_out [7:0] $end
+$scope module acc $end
+$var wire 1 $ clk $end
+$var wire 1 ' reset $end
+$var wire 1 - load $end
+$var wire 8 2 data_in [7:0] $end
+$var reg 8 3 data_out [7:0] $end
+$upscope $end
+$scope module alu $end
+$var wire 8 4 and_result [7:0] $end
+$var wire 2 5 opcode [1:0] $end
+$var wire 8 6 or_result [7:0] $end
+$var wire 8 7 sub_result [7:0] $end
+$var wire 1 8 sub_cout $end
+$var wire 8 9 result [7:0] $end
+$var wire 1 0 cout $end
+$var wire 8 : b [7:0] $end
+$var wire 8 ; add_result [7:0] $end
+$var wire 1 < add_cout $end
+$var wire 8 = a [7:0] $end
+$upscope $end
+$scope module flg $end
+$var wire 1 " carry_flag $end
+$var wire 1 0 cout $end
+$var wire 8 > result [7:0] $end
+$var wire 1 ! zero_flag $end
+$upscope $end
+$scope module fsm $end
+$var wire 1 $ clk $end
+$var wire 1 ' reset $end
+$var wire 1 , load_b $end
+$var wire 1 - load_acc $end
+$var wire 1 . load_a $end
+$var parameter 2 ? EXECUTE $end
+$var parameter 2 @ IDLE $end
+$var parameter 2 A LOAD_A $end
+$var parameter 2 B LOAD_B $end
+$var reg 2 C next_state [1:0] $end
+$var reg 2 D state [1:0] $end
+$upscope $end
+$scope module regA $end
+$var wire 1 $ clk $end
+$var wire 8 E data_in [7:0] $end
+$var wire 1 . load $end
+$var wire 1 ' reset $end
+$var reg 8 F data_out [7:0] $end
+$upscope $end
+$scope module regB $end
+$var wire 1 $ clk $end
+$var wire 8 G data_in [7:0] $end
+$var wire 1 , load $end
+$var wire 1 ' reset $end
+$var reg 8 H data_out [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 B
+b1 A
+b0 @
+b11 ?
+$end
+#0
+$dumpvars
+bx H
+b0 G
+bx F
+b0 E
+bx D
+bx C
+bx >
+bx =
+x<
+bx ;
+bx :
+bx 9
+x8
+bx 7
+bx 6
+b0 5
+bx 4
+bx 3
+bx 2
+bx 1
+x0
+bx /
+x.
+x-
+x,
+bx +
+bx *
+b0 )
+b0 (
+1'
+b0 &
+b0 %
+0$
+bx #
+x"
+x!
+$end
+#5
+1!
+b0 /
+b0 2
+b0 9
+b0 >
+0"
+00
+b0 7
+08
+b1 C
+b0 ;
+0<
+b0 6
+b0 4
+0.
+0,
+0-
+b0 D
+b0 +
+b0 =
+b0 F
+b0 *
+b0 :
+b0 H
+b0 #
+b0 1
+b0 3
+1$
+#10
+0$
+#12
+0'
+#15
+b10 C
+1.
+b1 D
+b1010 %
+b1010 (
+b1010 E
+b1010 G
+1$
+#20
+0$
+#25
+0!
+b1010 /
+b1010 2
+b1010 9
+b1010 >
+b11 C
+b1010 7
+b1010 ;
+b1010 6
+0.
+1,
+b10 D
+b1010 +
+b1010 =
+b1010 F
+b101 %
+b101 (
+b101 E
+b101 G
+1$
+#30
+0$
+#35
+b101 7
+b1111 /
+b1111 2
+b1111 9
+b1111 >
+b1111 ;
+b1111 6
+b0 C
+b101 *
+b101 :
+b101 H
+0,
+1-
+b11 D
+1$
+#40
+0$
+#45
+b1 C
+0-
+b0 D
+b1111 #
+b1111 1
+b1111 3
+1$
+#50
+0$
+#55
+b10 C
+1.
+b1 D
+1!
+b0 /
+b0 2
+b0 9
+b0 >
+b10 &
+b10 )
+b10 5
+b11110000 %
+b11110000 (
+b11110000 E
+b11110000 G
+1$
+#60
+0$
+#65
+b11 C
+b11101011 7
+b11110101 ;
+b11110101 6
+0.
+1,
+b10 D
+b11110000 +
+b11110000 =
+b11110000 F
+b1111 %
+b1111 (
+b1111 E
+b1111 G
+1$
+#70
+0$
+#75
+b11100001 7
+b11111111 ;
+b11111111 6
+b0 C
+b1111 *
+b1111 :
+b1111 H
+0,
+1-
+b11 D
+1$
+#80
+0$
+#85
+b1 C
+0-
+b0 D
+b0 #
+b0 1
+b0 3
+1$
+#90
+0$
+#95
+b10 C
+1.
+b1 D
+1$
+#100
+0$
+#105
+0!
+b1111 /
+b1111 2
+b1111 9
+b1111 >
+b11 C
+b0 7
+b11110 ;
+b1111 6
+b1111 4
+0.
+1,
+b10 D
+b1111 +
+b1111 =
+b1111 F
+1$

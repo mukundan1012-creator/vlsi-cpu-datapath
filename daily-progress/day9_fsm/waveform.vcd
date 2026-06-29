@@ -1,0 +1,118 @@
+$date
+	Sun Jun 28 13:18:17 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module day9_test $end
+$var wire 2 ! state [1:0] $end
+$var reg 1 " clk $end
+$var reg 1 # reset $end
+$scope module u1 $end
+$var wire 1 " clk $end
+$var wire 1 # reset $end
+$var parameter 2 $ GREEN $end
+$var parameter 2 % RED $end
+$var parameter 2 & YELLOW $end
+$var reg 2 ' next_state [1:0] $end
+$var reg 2 ( state [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 &
+b0 %
+b1 $
+$end
+#0
+$dumpvars
+bx (
+bx '
+1#
+0"
+bx !
+$end
+#5
+b1 '
+b0 !
+b0 (
+1"
+#10
+0"
+#12
+0#
+#15
+b10 '
+b1 !
+b1 (
+1"
+#20
+0"
+#25
+b0 '
+b10 !
+b10 (
+1"
+#30
+0"
+#35
+b1 '
+b0 !
+b0 (
+1"
+#40
+0"
+#45
+b10 '
+b1 !
+b1 (
+1"
+#50
+0"
+#55
+b0 '
+b10 !
+b10 (
+1"
+#60
+0"
+#65
+b1 '
+b0 !
+b0 (
+1"
+#70
+0"
+#75
+b10 '
+b1 !
+b1 (
+1"
+#80
+0"
+#85
+b0 '
+b10 !
+b10 (
+1"
+#90
+0"
+#95
+b1 '
+b0 !
+b0 (
+1"
+#100
+0"
+#105
+b10 '
+b1 !
+b1 (
+1"
+#110
+0"
+#112

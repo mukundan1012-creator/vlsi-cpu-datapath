@@ -1,0 +1,141 @@
+$date
+	Sun Jun 28 13:57:27 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module day10_test $end
+$var wire 4 ! reg_out [3:0] $end
+$var wire 4 " pc_out [3:0] $end
+$var wire 4 # acc_out [3:0] $end
+$var reg 1 $ clk $end
+$var reg 4 % data_in [3:0] $end
+$var reg 1 & load $end
+$var reg 1 ' reset $end
+$scope module u1 $end
+$var wire 1 $ clk $end
+$var wire 4 ( data_in [3:0] $end
+$var wire 1 & load $end
+$var wire 1 ' reset $end
+$var reg 4 ) data_out [3:0] $end
+$upscope $end
+$scope module u2 $end
+$var wire 1 $ clk $end
+$var wire 1 ' reset $end
+$var reg 4 * pc_out [3:0] $end
+$upscope $end
+$scope module u3 $end
+$var wire 4 + alu_result [3:0] $end
+$var wire 1 $ clk $end
+$var wire 1 & load $end
+$var wire 1 ' reset $end
+$var reg 4 , acc_out [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx ,
+b0 +
+bx *
+bx )
+b0 (
+1'
+0&
+b0 %
+0$
+bx #
+bx "
+bx !
+$end
+#5
+b0 !
+b0 )
+b0 "
+b0 *
+b0 #
+b0 ,
+1$
+#10
+0$
+#12
+0'
+#15
+b1 "
+b1 *
+1$
+#20
+0$
+#22
+1&
+b1010 %
+b1010 (
+b1010 +
+#25
+b1010 !
+b1010 )
+b10 "
+b10 *
+b1010 #
+b1010 ,
+1$
+#30
+0$
+#32
+0&
+#35
+b11 "
+b11 *
+1$
+#40
+0$
+#42
+b1111 %
+b1111 (
+b1111 +
+#45
+b100 "
+b100 *
+1$
+#50
+0$
+#55
+b101 "
+b101 *
+1$
+#60
+0$
+#62
+b101 %
+b101 (
+b101 +
+1&
+#65
+b101 !
+b101 )
+b110 "
+b110 *
+b101 #
+b101 ,
+1$
+#70
+0$
+#75
+b111 "
+b111 *
+1$
+#80
+0$
+#85
+b1000 "
+b1000 *
+1$
+#90
+0$
+#92
